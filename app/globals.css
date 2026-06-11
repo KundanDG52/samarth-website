@@ -1,0 +1,91 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --navy: #0A0F1E;
+  --silver: #C0C0C0;
+  --gold: #B8973A;
+  --cream: #F5F0E8;
+  --charcoal: #1C1C2E;
+  --gold-dim: rgba(184, 151, 58, 0.35);
+  --silver-dim: rgba(192, 192, 192, 0.15);
+}
+
+html {
+  scroll-behavior: auto;
+  background: var(--navy);
+}
+
+body {
+  background: var(--navy);
+  color: var(--cream);
+  overflow-x: hidden;
+}
+
+::selection {
+  background: var(--gold);
+  color: var(--navy);
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: var(--navy); }
+::-webkit-scrollbar-thumb { background: var(--gold-dim); border-radius: 2px; }
+
+/* Word reveal spans */
+.word-span {
+  display: inline-block;
+  will-change: transform, opacity;
+}
+
+/* Hero title shimmer */
+@keyframes shimmer {
+  0%   { background-position: -200% center; }
+  100% { background-position:  200% center; }
+}
+.shimmer-text {
+  background: linear-gradient(
+    90deg,
+    var(--silver) 0%,
+    #ffffff 30%,
+    var(--gold) 50%,
+    #ffffff 70%,
+    var(--silver) 100%
+  );
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  animation: shimmer 4s linear infinite;
+}
+
+/* Scroll arrow bounce */
+@keyframes bounce-down {
+  0%, 100% { transform: translateY(0); opacity: 0.6; }
+  50%       { transform: translateY(8px); opacity: 1; }
+}
+.bounce-arrow { animation: bounce-down 1.8s ease-in-out infinite; }
+
+/* Gold separator */
+.gold-sep {
+  width: 1px;
+  height: 48px;
+  background: var(--gold);
+  opacity: 0.5;
+  flex-shrink: 0;
+}
+
+/* Canvas fill */
+.r3f-canvas {
+  position: absolute !important;
+  inset: 0;
+  width: 100% !important;
+  height: 100% !important;
+}
+
+/* Card clip */
+.showcase-track {
+  position: relative;
+  overflow: hidden;
+}
