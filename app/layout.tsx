@@ -20,6 +20,11 @@ export const metadata: Metadata = {
   title: "Samarth Silver Jewellery — Est. 1987",
   description:
     "Premium handcrafted silver jewellery by Dilip Gahalot, Vile Parle East, Mumbai. Since 1987.",
+  icons: {
+    icon: "/icon.svg",
+    shortcut: "/icon.svg",
+    apple: "/icon.svg",
+  },
 };
 
 export default function RootLayout({

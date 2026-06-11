@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Rounded square border -->
+  <rect x="18" y="18" width="476" height="476" rx="88" ry="88"
+        fill="white" stroke="black" stroke-width="22"/>
+
+  <!-- Left "S" -->
+  <text x="148" y="330"
+        text-anchor="middle"
+        font-family="'Georgia', 'Times New Roman', serif"
+        font-size="240"
+        font-weight="700"
+        fill="none"
+        stroke="black"
+        stroke-width="18"
+        stroke-linejoin="round"
+        stroke-linecap="round">S</text>
+
+  <!-- Right "s" (lowercase) -->
+  <text x="364" y="330"
+        text-anchor="middle"
+        font-family="'Georgia', 'Times New Roman', serif"
+        font-size="240"
+        font-weight="700"
+        fill="none"
+        stroke="black"
+        stroke-width="18"
+        stroke-linejoin="round"
+        stroke-linecap="round">s</text>
+</svg>
